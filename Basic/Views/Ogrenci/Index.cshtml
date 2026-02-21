@@ -1,0 +1,83 @@
+@model IEnumerable<Ogrenci>
+
+<div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+    <div>
+        <h3 class="mb-0">Öğrenciler</h3>
+        <div class="text-secondary small">Toplam: @Model?.Count()</div>
+    </div>
+
+    <a asp-controller="Ogrenci" asp-action="Create" class="btn btn-primary px-3">
+        <i class="bi bi-plus-lg me-1"></i> Öğrenci Ekle
+    </a>
+    <hr>
+    <div class="col-md-12 mb-3">
+    <form asp-action="Index" asp-controller="Ogrenci" method="get">
+        <div class="input-group">
+            <input type="text"
+                   class="form-control"
+                   name="searchString"
+                   value="@ViewBag.SearchString"
+                   placeholder="Öğrenci adı ara..." />
+
+            <button type="submit" class="btn btn-secondary">
+                Ara
+            </button>
+
+            <a asp-action="Index" asp-controller="Ogrenci"
+               class="btn btn-outline-secondary">
+                Temizle
+            </a>
+        </div>
+    </form>
+</div>
+</div>
+
+<div class="row g-3">
+@foreach (var ogrenci in Model)
+{
+    <div class="col-12 col-sm-6 col-lg-4 col-xxl-3">
+        <div class="card student-card h-100 border-0 shadow-sm">
+            <div class="ratio ratio-4x3 rounded-top overflow-hidden">
+                <img src="~/img/@ogrenci.Image"
+                     class="w-100 h-100 object-fit-cover"
+                     alt="@ogrenci.AdSoyad" />
+            </div>
+
+            <div class="card-body">
+                <div class="d-flex align-items-start justify-content-between gap-2">
+                    <div>
+                        <h5 class="card-title mb-1">@ogrenci.AdSoyad</h5>
+                        <div class="text-secondary small">
+                            <i class="bi bi-envelope me-1"></i>@ogrenci.Eposta
+                        </div>
+                    </div>
+
+                    <span class="badge text-bg-light border">Öğrenci</span>
+                </div>
+
+                <div class="d-flex gap-2 mt-3">
+                    <a asp-controller="Ogrenci" asp-action="Profile" asp-route-id="@ogrenci.OgrenciId"
+                       class="btn btn-outline-secondary btn-sm w-100">
+                        Profil
+                    </a>
+                    <a asp-controller="Ogrenci" asp-action="Edit" asp-route-id="@ogrenci.OgrenciId"
+                       class="btn btn-outline-primary btn-sm w-100">
+                        Düzenle
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+</div>
+
+<style>
+    .student-card{
+        border-radius: 16px;
+        transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .student-card:hover{
+        transform: translateY(-4px);
+        box-shadow: 0 14px 30px rgba(0,0,0,.12) !important;
+    }
+</style>

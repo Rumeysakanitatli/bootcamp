@@ -1,0 +1,19 @@
+@model BootcampKayit
+
+<h2>Kursa kayıt ekle</h2>
+
+<form asp-action="Create" asp-controller="BootcampKayit" method="post">
+    <div class="mb-3">
+        <label asp-for="OgrenciId" class="form-control"></label>
+        <select asp-for="OgrenciId" asp-items="ViewBag.Ogrenciler" class="form-select">
+            <option value="">Seçiniz</option>
+        </select>
+    </div>
+    <div class="mb-3">
+        <label asp-for="BootcampId" class="form-control"></label>
+        <select asp-for="BootcampId" asp-items="ViewBag.Bootcampler" class="form-select">
+            <option value="">Seçiniz</option>
+        </select>
+    </div>
+    <button type="submit" class="btn btn-primary">Kaydet</button>
+</form>

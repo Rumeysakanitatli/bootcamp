@@ -1,0 +1,872 @@
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/appsettings.Development.json
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/appsettings.json
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Basic.staticwebassets.runtime.json
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Basic.staticwebassets.endpoints.json
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Basic
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Basic.deps.json
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Basic.runtimeconfig.json
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Basic.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Basic.pdb
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/rpswa.dswa.cache.json
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/Basic.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/Basic.AssemblyInfoInputs.cache
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/Basic.AssemblyInfo.cs
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/Basic.csproj.CoreCompileInputs.cache
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/Basic.MvcApplicationPartsAssemblyInfo.cache
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/Basic.RazorAssemblyInfo.cache
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/Basic.RazorAssemblyInfo.cs
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/Basic.sourcelink.json
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/rjimswa.dswa.cache.json
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/scopedcss/bundle/Basic.styles.css
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/scopedcss/projectbundle/Basic.bundle.scp.css
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/p9u49yiswo-b9sayid5wm.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/lk96txs0bc-61n19gt1b8.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/x01o48cb01-xtxxf3hu2r.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/u0ejbva4ls-bqjiyaj88i.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/vib31l5mf3-c2jlpeoesf.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/d4tmduo79q-erw9l3u2r3.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/arzgb21k6q-aexeepp0ev.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/9yw26ry4ve-d7shbmvgxk.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/9su2epg8js-ausgxo2sd3.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/i37nj9o5ty-k8d9w2qqmf.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/ms99i43zx5-cosvhxvwiu.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/7j0kn9c6k7-ub07r2b239.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/764iba649h-fvhpjtyr6v.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/nsm3bxxdbs-b7pk76d08c.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/rqle8ysue1-fsbi9cje9m.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/g4qdwfwoz3-rzd6atqjts.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/8tcj7blquu-ee0r1s7dh0.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/qndpwx0pjs-dxx9fxp4il.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/7p0gn2ck6e-jd9uben2k1.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/o0tzpck8g1-khv3u5hwcm.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/vu72pmodez-r4e9w2rdcm.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/ylsj08yo62-lcd1t2u6c8.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/vexpagg0gg-c2oey78nd0.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/xwd3z3sgi6-tdbxkamptv.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/66js7dq7y6-j5mq2jizvt.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/2bp3q6a6xf-06098lyss8.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/mx2r4qpgq1-nvvlpmu67g.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/jed2007y2b-s35ty4nyc5.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/00jzzhlxf5-pj5nd1wqec.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/8joccemjtt-46ein0sx1k.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/op3e919vb1-v0zj4ognzu.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/l3wp2w9q3j-37tfw0ft22.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/9xrmk7foiw-hrwsygsryq.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/ngul0webdt-pk9g2wxc8p.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/qnejv6wslt-ft3s53vfgj.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/fgd2rigjhi-6cfz1n2cew.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/q29t4ynnpf-6pdc2jztkx.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/4xt2ilf494-493y06b0oq.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/sv9jrlego4-iovd86k7lj.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/3n1pmyqome-vr1egmr9el.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/f8xmgvqu2s-kbrnm935zg.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/ze4ixvf95e-jj8uyg4cgr.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/qo1alej2n0-y7v9cxd14o.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/xcat9eyppz-notf2xhcfb.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/d3gglsgrw3-h1s4sie4z3.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/ncedr44hi6-63fj8s7r0e.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/x3voafs0ct-0j3bgjxly4.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/uq6uv8mzi9-47otxtyo56.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/8hgfetbn0x-4v8eqarkd7.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/z5djdriy8u-356vix0kms.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/bff8p3xmpv-83jwlth58m.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/8wmugo6kb0-mrlpezrjn3.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/xxnop6oqer-lzl9nlhx6b.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/019vr2tc65-ag7o75518u.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/t99m3jxe1z-x0q3zqp4vz.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/n66bnqxjq3-0i3buxo5is.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/w8za4tks9y-o1o13a6vjx.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/ebs8mlkb75-ttgo8qnofa.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/v6qe2we89p-2z0ns9nrw6.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/7hcax73fhh-muycvpuwrr.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/u2yxf7ydg7-87fc7y1x7t.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/l6assp01np-mlv21k5csn.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/9rzzs8xft2-37ahilw0fd.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/compressed/z88fci1r6k-37ahilw0fd.gz
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/staticwebassets.build.json
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/staticwebassets.build.json.cache
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/staticwebassets.development.json
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/Basic.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/refint/Basic.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/Basic.pdb
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/Basic.genruntimeconfig.cache
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/ref/Basic.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.Data.Sqlite.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Sqlite.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.Extensions.Caching.Abstractions.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.Extensions.Caching.Memory.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.Extensions.DependencyModel.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.Extensions.Logging.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.Extensions.Options.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.Extensions.Primitives.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/SQLitePCLRaw.batteries_v2.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/SQLitePCLRaw.core.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/SQLitePCLRaw.provider.e_sqlite3.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/browser-wasm/nativeassets/net9.0/e_sqlite3.a
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/linux-arm/native/libe_sqlite3.so
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/linux-arm64/native/libe_sqlite3.so
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/linux-armel/native/libe_sqlite3.so
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/linux-mips64/native/libe_sqlite3.so
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/linux-musl-arm/native/libe_sqlite3.so
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/linux-musl-arm64/native/libe_sqlite3.so
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/linux-musl-s390x/native/libe_sqlite3.so
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/linux-musl-x64/native/libe_sqlite3.so
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/linux-ppc64le/native/libe_sqlite3.so
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/linux-s390x/native/libe_sqlite3.so
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/linux-x64/native/libe_sqlite3.so
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/linux-x86/native/libe_sqlite3.so
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/maccatalyst-arm64/native/libe_sqlite3.dylib
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/maccatalyst-x64/native/libe_sqlite3.dylib
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/osx-arm64/native/libe_sqlite3.dylib
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/osx-x64/native/libe_sqlite3.dylib
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/win-arm/native/e_sqlite3.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/win-arm64/native/e_sqlite3.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/win-x64/native/e_sqlite3.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/runtimes/win-x86/native/e_sqlite3.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/Basic.csproj.AssemblyReference.cache
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/obj/Debug/net9.0/Basic.csproj.Up2Date
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Humanizer.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.Build.Locator.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.CodeAnalysis.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/Mono.TextTemplating.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/System.CodeDom.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/System.Composition.AttributedModel.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/System.Composition.Convention.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/System.Composition.Hosting.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/System.Composition.Runtime.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/System.Composition.TypedParts.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/ahmetkaya/Documents/GitHub/Ai-Web/Basic/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\appsettings.json
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Basic.staticwebassets.runtime.json
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Basic.staticwebassets.endpoints.json
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Basic.exe
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Basic.deps.json
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Basic.runtimeconfig.json
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Basic.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Basic.pdb
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\Basic.csproj.AssemblyReference.cache
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\Basic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\Basic.AssemblyInfoInputs.cache
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\Basic.AssemblyInfo.cs
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\Basic.csproj.CoreCompileInputs.cache
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\Basic.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\Basic.RazorAssemblyInfo.cache
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\Basic.RazorAssemblyInfo.cs
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\Basic.sourcelink.json
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\scopedcss\bundle\Basic.styles.css
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\scopedcss\projectbundle\Basic.bundle.scp.css
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\p9u49yiswo-b9sayid5wm.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\lk96txs0bc-61n19gt1b8.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\x01o48cb01-xtxxf3hu2r.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\u0ejbva4ls-t1cqhe9u97.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\vib31l5mf3-c2jlpeoesf.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\d4tmduo79q-sejl45xvog.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\arzgb21k6q-aexeepp0ev.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\9yw26ry4ve-xvp3kq03qx.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\9su2epg8js-ausgxo2sd3.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\i37nj9o5ty-22vffe00uq.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\ms99i43zx5-cosvhxvwiu.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\7j0kn9c6k7-qesaa3a1fm.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\764iba649h-fvhpjtyr6v.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\nsm3bxxdbs-tmc1g35s3z.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\rqle8ysue1-fsbi9cje9m.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\g4qdwfwoz3-rxsg74s51o.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\8tcj7blquu-ee0r1s7dh0.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\qndpwx0pjs-q9ht133ko3.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\7p0gn2ck6e-jd9uben2k1.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\o0tzpck8g1-gye83jo8yx.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\vu72pmodez-r4e9w2rdcm.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\ylsj08yo62-wl58j5mj3v.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\vexpagg0gg-c2oey78nd0.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\xwd3z3sgi6-d4r6k3f320.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\66js7dq7y6-j5mq2jizvt.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\2bp3q6a6xf-keugtjm085.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\mx2r4qpgq1-nvvlpmu67g.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\jed2007y2b-zub09dkrxp.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\00jzzhlxf5-pj5nd1wqec.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\8joccemjtt-43atpzeawx.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\op3e919vb1-v0zj4ognzu.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\l3wp2w9q3j-ynyaa8k90p.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\9xrmk7foiw-hrwsygsryq.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\ngul0webdt-c63t5i9ira.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\qnejv6wslt-ft3s53vfgj.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\fgd2rigjhi-4094rpi4f9.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\q29t4ynnpf-6pdc2jztkx.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\4xt2ilf494-hd3gran6i8.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\sv9jrlego4-iovd86k7lj.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\3n1pmyqome-ltid2c489k.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\f8xmgvqu2s-kbrnm935zg.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\ze4ixvf95e-8vyfqsqgz1.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\qo1alej2n0-y7v9cxd14o.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\xcat9eyppz-u9q1upor1n.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\d3gglsgrw3-h1s4sie4z3.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\ncedr44hi6-4d85u1mtcx.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\x3voafs0ct-0j3bgjxly4.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\uq6uv8mzi9-03hjc8e09r.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\8hgfetbn0x-48y08845bh.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\z5djdriy8u-356vix0kms.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\bff8p3xmpv-83jwlth58m.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\8wmugo6kb0-mrlpezrjn3.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\xxnop6oqer-worgj0nhwm.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\019vr2tc65-gk0pw8i4co.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\t99m3jxe1z-x0q3zqp4vz.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\n66bnqxjq3-d6nrnj6jjx.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\w8za4tks9y-m9qm4tazc0.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\ebs8mlkb75-ttgo8qnofa.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\v6qe2we89p-jjsuc0puko.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\7hcax73fhh-9vr69e8ynj.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\u2yxf7ydg7-87fc7y1x7t.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\l6assp01np-mlv21k5csn.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\9rzzs8xft2-qb1mjm7bvp.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\compressed\z88fci1r6k-qb1mjm7bvp.gz
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\Basic.csproj.Up2Date
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\Basic.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\refint\Basic.dll
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\Basic.pdb
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\Basic.genruntimeconfig.cache
+C:\Users\Rumeysa\Desktop\BTK\Ai-Web\Basic\obj\Debug\net9.0\ref\Basic.dll
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\Basic.csproj.AssemblyReference.cache
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\Basic.dll
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\refint\Basic.dll
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\Basic.pdb
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\appsettings.json
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Basic.staticwebassets.runtime.json
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Basic.staticwebassets.endpoints.json
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Basic.exe
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\Basic\Basic\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\Basic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\Basic.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\Basic.AssemblyInfo.cs
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\Basic.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\Basic.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\Basic.RazorAssemblyInfo.cache
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\Basic.RazorAssemblyInfo.cs
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\scopedcss\bundle\Basic.styles.css
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\scopedcss\projectbundle\Basic.bundle.scp.css
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\p9u49yiswo-b9sayid5wm.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\lk96txs0bc-61n19gt1b8.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\x01o48cb01-xtxxf3hu2r.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\u0ejbva4ls-t1cqhe9u97.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\vib31l5mf3-c2jlpeoesf.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\d4tmduo79q-sejl45xvog.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\arzgb21k6q-aexeepp0ev.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\9yw26ry4ve-xvp3kq03qx.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\9su2epg8js-ausgxo2sd3.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\i37nj9o5ty-22vffe00uq.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\ms99i43zx5-cosvhxvwiu.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\7j0kn9c6k7-qesaa3a1fm.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\764iba649h-fvhpjtyr6v.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\nsm3bxxdbs-tmc1g35s3z.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\rqle8ysue1-fsbi9cje9m.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\g4qdwfwoz3-rxsg74s51o.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\8tcj7blquu-ee0r1s7dh0.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\qndpwx0pjs-q9ht133ko3.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\7p0gn2ck6e-jd9uben2k1.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\o0tzpck8g1-gye83jo8yx.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\vu72pmodez-r4e9w2rdcm.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\ylsj08yo62-wl58j5mj3v.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\vexpagg0gg-c2oey78nd0.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\xwd3z3sgi6-d4r6k3f320.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\66js7dq7y6-j5mq2jizvt.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\2bp3q6a6xf-keugtjm085.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\mx2r4qpgq1-nvvlpmu67g.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\jed2007y2b-zub09dkrxp.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\00jzzhlxf5-pj5nd1wqec.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\8joccemjtt-43atpzeawx.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\op3e919vb1-v0zj4ognzu.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\l3wp2w9q3j-ynyaa8k90p.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\9xrmk7foiw-hrwsygsryq.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\ngul0webdt-c63t5i9ira.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\qnejv6wslt-ft3s53vfgj.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\fgd2rigjhi-4094rpi4f9.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\q29t4ynnpf-6pdc2jztkx.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\4xt2ilf494-hd3gran6i8.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\sv9jrlego4-iovd86k7lj.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\3n1pmyqome-ltid2c489k.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\f8xmgvqu2s-kbrnm935zg.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\ze4ixvf95e-8vyfqsqgz1.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\qo1alej2n0-y7v9cxd14o.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\xcat9eyppz-u9q1upor1n.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\d3gglsgrw3-h1s4sie4z3.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\ncedr44hi6-4d85u1mtcx.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\x3voafs0ct-0j3bgjxly4.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\uq6uv8mzi9-03hjc8e09r.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\8hgfetbn0x-48y08845bh.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\z5djdriy8u-356vix0kms.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\bff8p3xmpv-83jwlth58m.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\8wmugo6kb0-mrlpezrjn3.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\xxnop6oqer-worgj0nhwm.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\019vr2tc65-gk0pw8i4co.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\t99m3jxe1z-x0q3zqp4vz.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\n66bnqxjq3-d6nrnj6jjx.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\w8za4tks9y-m9qm4tazc0.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\ebs8mlkb75-ttgo8qnofa.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\v6qe2we89p-jjsuc0puko.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\7hcax73fhh-9vr69e8ynj.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\u2yxf7ydg7-87fc7y1x7t.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\l6assp01np-mlv21k5csn.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\9rzzs8xft2-qb1mjm7bvp.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\compressed\z88fci1r6k-qb1mjm7bvp.gz
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Dell\Desktop\Basic\Basic\obj\Debug\net9.0\Basic.csproj.Up2Date
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\Basic.csproj.AssemblyReference.cache
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\Basic.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\refint\Basic.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\Basic.pdb
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\appsettings.json
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Basic.staticwebassets.endpoints.json
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Basic.staticwebassets.runtime.json
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Basic.exe
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Basic.deps.json
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Basic.runtimeconfig.json
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Basic.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Basic.pdb
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\Basic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\Basic.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\Basic.AssemblyInfo.cs
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\Basic.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\Basic.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\Basic.RazorAssemblyInfo.cache
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\Basic.RazorAssemblyInfo.cs
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\scopedcss\bundle\Basic.styles.css
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\scopedcss\projectbundle\Basic.bundle.scp.css
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\p9u49yiswo-b9sayid5wm.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\lk96txs0bc-61n19gt1b8.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\x01o48cb01-xtxxf3hu2r.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\u0ejbva4ls-t1cqhe9u97.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\vib31l5mf3-c2jlpeoesf.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\d4tmduo79q-sejl45xvog.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\arzgb21k6q-aexeepp0ev.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\9yw26ry4ve-xvp3kq03qx.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\9su2epg8js-ausgxo2sd3.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\i37nj9o5ty-22vffe00uq.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\ms99i43zx5-cosvhxvwiu.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\7j0kn9c6k7-qesaa3a1fm.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\764iba649h-fvhpjtyr6v.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\nsm3bxxdbs-tmc1g35s3z.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\rqle8ysue1-fsbi9cje9m.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\g4qdwfwoz3-rxsg74s51o.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\8tcj7blquu-ee0r1s7dh0.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\qndpwx0pjs-q9ht133ko3.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\7p0gn2ck6e-jd9uben2k1.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\o0tzpck8g1-gye83jo8yx.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\vu72pmodez-r4e9w2rdcm.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\ylsj08yo62-wl58j5mj3v.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\vexpagg0gg-c2oey78nd0.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\xwd3z3sgi6-d4r6k3f320.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\66js7dq7y6-j5mq2jizvt.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\2bp3q6a6xf-keugtjm085.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\mx2r4qpgq1-nvvlpmu67g.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\jed2007y2b-zub09dkrxp.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\00jzzhlxf5-pj5nd1wqec.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\8joccemjtt-43atpzeawx.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\op3e919vb1-v0zj4ognzu.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\l3wp2w9q3j-ynyaa8k90p.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\9xrmk7foiw-hrwsygsryq.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\ngul0webdt-c63t5i9ira.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\qnejv6wslt-ft3s53vfgj.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\fgd2rigjhi-4094rpi4f9.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\q29t4ynnpf-6pdc2jztkx.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\4xt2ilf494-hd3gran6i8.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\sv9jrlego4-iovd86k7lj.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\3n1pmyqome-ltid2c489k.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\f8xmgvqu2s-kbrnm935zg.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\ze4ixvf95e-8vyfqsqgz1.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\qo1alej2n0-y7v9cxd14o.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\xcat9eyppz-u9q1upor1n.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\d3gglsgrw3-h1s4sie4z3.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\ncedr44hi6-4d85u1mtcx.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\x3voafs0ct-0j3bgjxly4.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\uq6uv8mzi9-03hjc8e09r.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\8hgfetbn0x-48y08845bh.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\z5djdriy8u-356vix0kms.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\bff8p3xmpv-83jwlth58m.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\8wmugo6kb0-mrlpezrjn3.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\xxnop6oqer-worgj0nhwm.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\019vr2tc65-gk0pw8i4co.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\t99m3jxe1z-x0q3zqp4vz.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\n66bnqxjq3-d6nrnj6jjx.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\w8za4tks9y-m9qm4tazc0.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\ebs8mlkb75-ttgo8qnofa.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\v6qe2we89p-jjsuc0puko.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\7hcax73fhh-9vr69e8ynj.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\u2yxf7ydg7-87fc7y1x7t.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\l6assp01np-mlv21k5csn.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\9rzzs8xft2-qb1mjm7bvp.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\compressed\z88fci1r6k-qb1mjm7bvp.gz
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\Basic.csproj.Up2Date
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\Basic.genruntimeconfig.cache
+C:\Users\Dell\Desktop\Yeni klasör (2)\Basic\Basic\obj\Debug\net9.0\ref\Basic.dll

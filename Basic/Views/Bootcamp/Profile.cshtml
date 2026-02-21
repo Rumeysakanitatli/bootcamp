@@ -1,0 +1,54 @@
+@model Bootcamp
+
+<div class="container mb-8">
+    <div class="row">
+        <div class="col-md-3">
+            <div class="text-center mb-3">
+                <img src="~/img/@Model.Image" class="rounded-circle img-thumbnail" style="width: 250px; height: 250px;"
+                     alt="" />
+            </div>
+        </div>
+        <div class="col-md-9">
+            <div class="card">
+                <div class="header">
+                    <h4 class="header-title">Bootcamp Bilgileri</h4>
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">@Model.BootcampName</h2>
+
+                </div>
+                <div class="mt-3">
+                    <a asp-action="Edit" asp-controller="Bootcamp" asp-route-id="@Model.BootcampId"
+                       class="btn btn-warning m-2">Edit</a>
+
+                    <a href="#" onclick="confirmDelete(@Model.BootcampId)"                    class="btn btn-danger m-2">Delete</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function confirmDelete(BootcampId) {
+        if (confirm("Bootcamp silmek istediğinizden emin misiniz ?")) {
+            fetch('@Url.Action(action: "Delete", controller: "Bootcamp")/' + BootcampId, {
+                method: "POST",
+                headers: {
+                    'Content-Type': 'application/json',
+                    "X-Requested-With": "XMLHttpRequest"
+                }
+            })
+                .then(response => {
+                    if (response.ok) {
+                        window.location.href = "@Url.Action(action: "Index", controller: "Bootcamp")";
+                    } else {
+                        alert("Silme işlemi gerçekleştirilmedi.");
+                    }
+                })
+                .catch(error => {
+                    console.error("Silme işlemi sırasında hata oluştu", error);
+                    alert("Silme işlemi gerçekleştirilemedi");
+                })
+        }
+    }
+</script>
