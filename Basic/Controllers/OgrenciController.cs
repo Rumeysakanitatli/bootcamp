@@ -63,22 +63,19 @@ namespace Basic.Controllers
             return View();
         }
         [HttpGet]
-        public async Task<IActionResult> Edit(int? id)
+        public async Task<IActionResult> Details(int? id)
         {
             if (id == null)
             {
                 return NotFound();
             }
-            var ogr = await _context.Ogrenciler.FindAsync(id);
+            var ogr = await _context.Ogrenciler.Include(o => o.BootcampKayitlar).FirstOrDefaultAsync(o => o.OgrenciId == id);
             if (ogr == null)
             {
                 return NotFound();
             }
             return View(ogr);
-
         }
-
-
         [HttpPost]
         public async Task<IActionResult> Edit(int? id, Ogrenci model, IFormFile? imageFile)
         {
@@ -128,7 +125,7 @@ namespace Basic.Controllers
             {
                 return NotFound();
             }
-            var ogr = await _context.Ogrenciler.FindAsync(id);
+            var ogr = await _context.Ogrenciler.Include(o=>o.BootcampKayitlar).ThenInclude(b=>b.Bootcamp).FirstOrDefaultAsync(o=>o.OgrenciId ==id);
             if (ogr == null)
             {
                 return NotFound();

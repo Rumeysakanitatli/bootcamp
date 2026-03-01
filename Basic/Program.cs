@@ -1,4 +1,5 @@
 using Basic.Data;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -11,6 +12,14 @@ builder.Services.AddDbContext<DataContext>(options =>
    var connectionString = config.GetConnectionString("database"); 
    options.UseSqlite(connectionString);
 });
+builder.Services.AddIdentity<ApplicationUser, IdentityRole>(opt=>
+{
+    opt.Password.RequireDigit = false;
+    opt.Password.RequiredLength = 6;
+    opt.User.RequireUniqueEmail = true;
+    opt.Lockout.MaxFailedAccessAttempts = 5;
+}).AddEntityFrameworkStores<DataContext>();
+builder.Services.AddHttpClient<Basic.Services.GeminiChatService>();
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
@@ -24,6 +33,7 @@ if (!app.Environment.IsDevelopment())
 app.UseHttpsRedirection();
 app.UseRouting();
 
+app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapStaticAssets();

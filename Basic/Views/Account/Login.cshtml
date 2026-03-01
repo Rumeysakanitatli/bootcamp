@@ -1,0 +1,49 @@
+@model Basic.Models.Loginvm
+
+@{
+    ViewData["Title"] = "Giriş Yap";
+}
+
+<div class="container d-flex justify-content-center align-items-center" style="min-height: 100vh;">
+    <div class="card shadow-lg" style="width: 100%; max-width: 400px;">
+        <div class="card-body p-5 position-relative">
+            <!-- always show exit/back button at top-right -->
+            <a href="/" class="btn btn-danger btn-sm position-absolute" style="top:10px; right:10px;">Çıkış</a>
+            @if (User.Identity.IsAuthenticated)
+            {
+                <form asp-action="Logout" asp-controller="Account" method="post" class="mb-3 text-end">
+                    <button type="submit" class="btn btn-outline-danger btn-sm">Çıkış Yap</button>
+                </form>
+            }
+            <h2 class="text-center mb-4">Giriş Yap</h2>
+            
+            <form asp-action="Login" asp-controller="Account" method="post">
+                <div class="mb-3">
+                    <label asp-for="Email" class="form-label">Email</label>
+                    <input asp-for="Email" class="form-control" required>
+                    <span asp-validation-for="Email" class="text-danger"></span>
+                </div>
+                
+                <div class="mb-3">
+                    <label asp-for="Password" class="form-label">Şifre</label>
+                    <input asp-for="Password" class="form-control" required>
+                    <span asp-validation-for="Password" class="text-danger"></span>
+                </div>
+                
+                <button type="submit" class="btn btn-primary w-100">Giriş Yap</button>
+            </form>
+            
+            <hr class="my-4">
+            
+            <p class="text-center mb-0">
+                Hesabınız yok mu? <a asp-action="Register" asp-controller="Account">Kayıt Olun</a>
+            </p>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

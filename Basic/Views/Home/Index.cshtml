@@ -1,8 +1,129 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Ana Sayfa - Bootcamp Kursları";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+<!-- Hero Section -->
+<section class="hero-section" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 80px 0; text-align: center;">
+    <div class="container">
+        <h1 class="display-4 fw-bold mb-4">Bootcamp Eğitim Platformu</h1>
+        <p class="lead mb-4">Profesyonel yazılımcılar yetiştiren yoğun eğitim programları</p>
+        <a href="/Account/Register" class="btn btn-light btn-lg me-2">Hemen Kayıt Ol</a>
+        <a href="/Account/Login" class="btn btn-outline-light btn-lg">Giriş Yap</a>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Neden Bizimle Eğitim Almalısınız?</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card border-0 shadow-sm text-center">
+                    <div class="card-body">
+                        <i class="bi bi-book-fill" style="font-size: 3rem; color: #667eea;"></i>
+                        <h5 class="card-title mt-3">Kapsamlı Eğitim</h5>
+                        <p class="card-text">Güncel teknolojiler ve en iyi uygulamalarla hazırlanmış müfredatlar</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card border-0 shadow-sm text-center">
+                    <div class="card-body">
+                        <i class="bi bi-people-fill" style="font-size: 3rem; color: #764ba2;"></i>
+                        <h5 class="card-title mt-3">Uzman Eğitmenler</h5>
+                        <p class="card-text">Endüstride tecrübeli profesyonellerden doğrudan öğrenin</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card border-0 shadow-sm text-center">
+                    <div class="card-body">
+                        <i class="bi bi-briefcase-fill" style="font-size: 3rem; color: #667eea;"></i>
+                        <h5 class="card-title mt-3">Kariyer Desteği</h5>
+                        <p class="card-text">Eğitim sonrası iş bulma yardımı ve mentorship programı</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Bootcamp Courses Section -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Mevcut Bootcamp Programları</h2>
+        <div class="row">
+            <div class="col-lg-6 mb-4">
+                <div class="card shadow-lg border-0">
+                    <div class="card-body p-4">
+                        <h5 class="card-title text-primary fw-bold">Web Geliştirme Bootcamp</h5>
+                        <p class="card-text mb-3">HTML, CSS, JavaScript, React, ASP.NET Core ve veritabanı teknolojilerini öğrenin.</p>
+                        <div class="mb-3">
+                            <span class="badge bg-primary">12 Hafta</span>
+                            <span class="badge bg-success">Full-Time</span>
+                        </div>
+                        <a href="/Bootcamp/Index" class="btn btn-primary btn-sm">Detayları Gör</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 mb-4">
+                <div class="card shadow-lg border-0">
+                    <div class="card-body p-4">
+                        <h5 class="card-title text-success fw-bold">Mobil Uygulama Geliştirme</h5>
+                        <p class="card-text mb-3">iOS ve Android uygulamaları geliştirmek için Flutter veya React Native öğrenin.</p>
+                        <div class="mb-3">
+                            <span class="badge bg-success">10 Hafta</span>
+                            <span class="badge bg-primary">Full-Time</span>
+                        </div>
+                        <a href="/Bootcamp/Index" class="btn btn-success btn-sm">Detayları Gör</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 mb-4">
+                <div class="card shadow-lg border-0">
+                    <div class="card-body p-4">
+                        <h5 class="card-title text-info fw-bold">Veri Analitik & AI</h5>
+                        <p class="card-text mb-3">Python, Machine Learning ve veri analizi tekniklerini uygulayarak veri-driven çözümler oluşturun.</p>
+                        <div class="mb-3">
+                            <span class="badge bg-info">14 Hafta</span>
+                            <span class="badge bg-warning">Full-Time</span>
+                        </div>
+                        <a href="/Bootcamp/Index" class="btn btn-info btn-sm">Detayları Gör</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 mb-4">
+                <div class="card shadow-lg border-0">
+                    <div class="card-body p-4">
+                        <h5 class="card-title text-warning fw-bold">DevOps & Cloud</h5>
+                        <p class="card-text mb-3">Docker, Kubernetes, AWS, Azure ve bulut mimarisinin temellerini öğrenin.</p>
+                        <div class="mb-3">
+                            <span class="badge bg-warning">10 Hafta</span>
+                            <span class="badge bg-danger">Full-Time</span>
+                        </div>
+                        <a href="/Bootcamp/Index" class="btn btn-warning btn-sm">Detayları Gör</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-5" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-align: center;">
+    <div class="container">
+        <h3 class="mb-4">Kariyer Değişikliğini Başlatmaya Hazır mısınız?</h3>
+        <p class="lead mb-4">Binlerce öğrenci hayallarını gerçeğe dönüştürdü. Sırada siz var!</p>
+        <a href="/Account/Register" class="btn btn-light btn-lg">Başlayın</a>
+    </div>
+</section>
+
+<style>
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2) !important;
+}
+</style>

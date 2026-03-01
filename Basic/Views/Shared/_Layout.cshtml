@@ -24,17 +24,28 @@
                             <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Ogrenci" asp-action="Index">Ogrenciler</a>
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Account" asp-action="Login">Giriş</a>
                         </li>
-                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Bootcamp" asp-action="Index">Bootcamp</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="BootcampKayit" asp-action="Create">Bootcamp Kayit</a>
-                        </li>
+                        @if (User.Identity.IsAuthenticated)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" asp-area="" asp-controller="Ogrenci" asp-action="Index">Ogrenciler</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" asp-area="" asp-controller="Bootcamp" asp-action="Index">Bootcamp</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" asp-area="" asp-controller="BootcampKayit" asp-action="Create">Bootcamp Kayit</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" asp-area="" asp-controller="BootcampKayit" asp-action="Index">Bootcampöğrencileri</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-area="" asp-controller="AiAssistant" asp-action="Index" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white !important; padding: 8px 14px; border-radius: 20px; font-weight: bold; margin-left: 8px;">🤖 AI Asistan</a>
+                            </li>
+                        }
                     </ul>
                 </div>
-            </div>
         </nav>
     </header>
     <div class="container">

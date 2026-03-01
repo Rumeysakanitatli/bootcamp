@@ -15,9 +15,10 @@ namespace Basic.Controllers
         {
             _context = context;
         }
-        public IActionResult Index()
+        public async Task<IActionResult> Index()
         {
-            return View();
+            var Bootcampkayitları =await _context.BootcampKayit.Include(x=>x.Bootcamp).Include(x=>x.Ogrenci).ToListAsync();
+            return View(Bootcampkayitları);
         }
         // GET: Create
         public async Task<IActionResult> Create()

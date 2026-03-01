@@ -25,6 +25,18 @@
                 </div>
             </div>
         </div>
+         <div class="col-md-9">
+            <div class="card">
+                <div class="header">
+                    <h4 class="header-title">Kayıtlı Kullanıcılar</h4>
+                </div>
+                <div class="card-body">
+                <ul> @foreach(var item in Model.BootcampKayitlar){
+                    <li> @item.Ogrenci.AdSoyad </li>
+                }</ul>
+                </div>
+            </div>
+        </div>
     </div>
 </div>
 
